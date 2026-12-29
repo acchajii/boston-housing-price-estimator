@@ -70,3 +70,4 @@ boston_housing_price_estimator/
 - **R²**: proportion of target variation explained by the model.
 
 Results depend on the dataset version and train/test split. The app calculates metrics when it runs rather than hardcoding example scores.
+.
